@@ -4,7 +4,7 @@ version = "0.1.0"
 edition = "2021"
 authors = ["Minho"]
 description = "BACnet/IP device discovery and point reader in one binary: Who-Is/I-Am, ReadProperty, point lists to CSV/JSON, watch mode and a built-in simulator"
-license = "LicenseRef-Proprietary"
+license = "MIT OR Apache-2.0"
 repository = "https://github.com/Minho-Kr/bacscan"
 publish = false
 

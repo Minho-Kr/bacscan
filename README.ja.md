@@ -114,4 +114,4 @@ $ bacscan read 127.0.0.1:47900 ai:1,ai:3,bi:1,msv:1 --watch 1 --count 2
 
 ## ライセンス
 
-Proprietary. All rights reserved. See LICENSE.
+[Apache License 2.0](LICENSE-APACHE) または [MIT License](LICENSE-MIT) のいずれかを選んで利用できます。
